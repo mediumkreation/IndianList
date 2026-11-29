@@ -1725,6 +1725,7 @@ channeldurjoy.com##.col-md-6 .add
 paschimnepal.com##.col-md-6 > img.size-full
 outlookbangla.com##.col-md-8 .add
 surmanews24.com##.col-sm-4 .hidden-xs
+amritvichar.com##.col-xl-12 .pbwidget.htmlwidget
 jagratilahar.com##.col-xs-12 .whatsapp > img
 uttarakhandpost.com##.colombiaRequestSend
 aapkikhabar.com,anugrahavision.com,bhadainimirror.com,chandaulisamachar.com,cricketkhabara.com,fashionnewsera.com,haryanakranti.com,heraldspot.com,keralaonlinenews.com,newshaat.com,newstodaynetwork.com,rochakkhabare.com,thechopal.com##.colombiaadcode
@@ -3665,7 +3666,6 @@ loksevanews24.com##.w-full.py-4
 nrn.news##.w-full.shadow-sm
 argusnews.in##.w-full:has(> .items-center > .uppercase.font-bold)
 cgkhabar.com##.w-full:has(> ins.adsbygoogle)
-amritvichar.com##.w-kban
 indiainside.org##.w3-section
 sarabangla.net##.w3-tiny
 dailyamardin.com##.w_lead
