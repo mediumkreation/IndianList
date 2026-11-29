@@ -1729,7 +1729,7 @@ jagratilahar.com##.col-xs-12 .whatsapp > img
 uttarakhandpost.com##.colombiaRequestSend
 aapkikhabar.com,anugrahavision.com,bhadainimirror.com,chandaulisamachar.com,cricketkhabara.com,fashionnewsera.com,haryanakranti.com,heraldspot.com,keralaonlinenews.com,newshaat.com,newstodaynetwork.com,rochakkhabare.com,thechopal.com##.colombiaadcode
 livegoodmorning.com##.colombiainvalid
-3pm.in,aapkikhabar.com,bharattvlive.in,dailyharyananews.com,ekhabartoday.com,haryanakranti.com,humarabikaner.com,kasargodvartha.com,kathir.news,lifestylenama.in,manoranjannama.com,metrojournalonline.com,nayaharyana.com,newsmoments.in,newsremind.com,newstm.in,newstodaynetwork.com,palpalindia.in,publicnewstv.in,rochakkhabare.com,samacharnama.com,samachartoday.co.in,skynews100.com,udaipurtimes.com,yuvaharyana.com,zabardastharyana.com##.colombiatracked
+3pm.in,aapkikhabar.com,dailyharyananews.com,ekhabartoday.com,haryanakranti.com,humarabikaner.com,kasargodvartha.com,kathir.news,lifestylenama.in,manoranjannama.com,metrojournalonline.com,nayaharyana.com,newsmoments.in,newsremind.com,newstm.in,newstodaynetwork.com,palpalindia.in,publicnewstv.in,rochakkhabare.com,samacharnama.com,samachartoday.co.in,skynews100.com,udaipurtimes.com,yuvaharyana.com,zabardastharyana.com##.colombiatracked
 livegoodmorning.com##.colombiatracked > iframe
 usanewsonline.com##.column-inner
 24livenewspaper.com##.comContent div[style*="min-height: 225px;"]
@@ -2940,6 +2940,7 @@ nepalpati.com##.rojgar-img-blk
 amarbarishal24.com##.row + .single_side_bar
 awaaz24x7.com##.row > .mb-3
 southwrap.in##.row-thirty.sidebar
+bharattvlive.in##.row.d-117
 newssanjal.com##.row.mb-30
 chitwanpost.com.np##.rp-ad-slot
 timetvusa.com##.rt-post-slider-style1
