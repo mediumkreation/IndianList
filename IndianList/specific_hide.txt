@@ -2229,6 +2229,7 @@ beauronews.com,headline24x7.com,khabarduniya.com##.header-right-adv
 banglaralobd.com##.header-right-sidebar
 newsway.in##.header-right-widgets
 newssanjal.com##.header-second-adv
+insurancenewsbd.com##.header-section .content-body
 agrasor.com##.header-section .right-container
 pardasansar.com##.header-standard img
 awaaz24x7.com##.header-top .align-items-end
@@ -2607,7 +2608,7 @@ bdsangbadpratidin.com##.mobile-ad-fifteen-widget
 capitallivenews.com,farwesttimesdaily.com,kathmandupati.com##.modal-backdrop
 nepalipatra.com,onlinerapti.com,postpati.com##.modal-body
 dailysokalersomoy.com,janchhaya.in,nepalmamila.com,parichitkhabar.com,thewall.in,tulsipurkhabar.com##.modal-content
-ekantipur.com,nepalipaisa.com,watansamachar.com##.modal-dialog
+ekantipur.com,insurancenewsbd.com,nepalipaisa.com,watansamachar.com##.modal-dialog
 annapurnapost.com##.modal__img
 deshbandhu.co.in##.modal_wrapper_frame
 theleader.lk##.module-ct .custom
