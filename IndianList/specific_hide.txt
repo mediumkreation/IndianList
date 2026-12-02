@@ -1488,7 +1488,7 @@ banglarchithi.com,bdsomachar24.com,businesshour24.com,dakshinermashal.com,dristy
 dhaka18.com##.banner21
 manoramaonline.com##.bannerImage
 raftaarindianews.com,roorkeebuletinnews.com##.bannerListWidget
-bethanchokkhabar.com,satkarpost.com,sawalnepal.com##.banner__ads
+bethanchokkhabar.com,satkarpost.com##.banner__ads
 khanjahanali24.com##.banner_add_class_main
 khanjahanali24.com##.banner_add_class_right
 nationalpowernews.com,ntnews.com##.banner_ads
@@ -1960,8 +1960,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-kasaragodchannel.com#@#.elementor-widget-shortcode
 damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
+kasaragodchannel.com#@#.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -2082,6 +2082,7 @@ corporatenepal.com##.features-spaces-collages
 sudurpress.com##.field--name-field-ad-image
 tamil.filmibeat.com##.filmi-header-ad
 jagonews24.com##.fixed.-bottom-1
+sawalnepal.com##.fixed.bottom-0
 ctgpratidin.com,nepaljapan.com##.fixedbar
 avaninews.com##.fl-ad
 daniksamachar.com##.flashwp-featured-posts-area
@@ -2226,7 +2227,7 @@ jandarshannews.com##.header-nav-main.nav-right
 dtvbhaarat.in##.header-newspromo
 dinajpur24.com,techvoice24.com##.header-promo
 abstarnews.com,ehapurnews.com,jaivardhannews.com,jamalpurlive.net,malayalamexpress.in,newsdna.co.in,p2pnews.co,samvaad365.com,thelatestnews.co.in,ukfastkhabar.com,wegarhwali.com##.header-promotion
-azadsandesh.com,bikashnews.com,chattogramersomoy.com,chitwanaaja.com,chitwanpress.com,dainikbirgunj.com,halkarosamachar.com,hamrokantipur.com,himnewspost.com,khabarnp.com,lalsobuzerkotha.com,muldharmedia.com,nainitalsamachar.org,narayanidainik.com,nepaldesh.com,nepalsandesh.com,newsviewspost.com,reporterseye.com,sawalnepal.com,starvrutta.com##.header-right
+azadsandesh.com,bikashnews.com,chattogramersomoy.com,chitwanaaja.com,chitwanpress.com,dainikbirgunj.com,halkarosamachar.com,hamrokantipur.com,himnewspost.com,khabarnp.com,lalsobuzerkotha.com,muldharmedia.com,nainitalsamachar.org,narayanidainik.com,nepaldesh.com,nepalsandesh.com,newsviewspost.com,reporterseye.com,starvrutta.com##.header-right
 beauronews.com,headline24x7.com,khabarduniya.com##.header-right-adv
 banglaralobd.com##.header-right-sidebar
 newsway.in##.header-right-widgets
@@ -2360,7 +2361,7 @@ sudarshannews.in##.imggoogel
 sudarshannews.in##.imgslider img:not([src*="pratibha.jpeg"])
 harekpal.com##.in-news-advertisement
 ekuruvi.com##.in-pan-ad
-aagyakhabar.com,abpcrimenews.com,afnainews.com,bethanchokkhabar.com,ekhabarnet.com,janasarokar.com,kalikadainik.com,khabarnp.com,moolbato.com,nagarikaawaj.com,nepsebajar.com,ournewscrew.com,pahilokhabar.com,sadaksanchar.com,sagarmathakhabar.com,samayahub.com,satkarpost.com,sawalnepal.com,vanipress.com,yuwadaily.com##.in__between_ads
+aagyakhabar.com,abpcrimenews.com,afnainews.com,bethanchokkhabar.com,ekhabarnet.com,janasarokar.com,kalikadainik.com,khabarnp.com,moolbato.com,nagarikaawaj.com,nepsebajar.com,ournewscrew.com,pahilokhabar.com,sadaksanchar.com,sagarmathakhabar.com,samayahub.com,satkarpost.com,vanipress.com,yuwadaily.com##.in__between_ads
 lokmat.com,lokmatnews.in##.inarticleAd
 lumbinisanchar.com##.index-ads
 amadershomoy.com##.index_ads_one
@@ -3063,7 +3064,7 @@ crimediarybd.com##.sidebar-widget:has(> .widget-body > p:only-child )
 pardaphashnews.live##.sidebar-widget:has(> .widget-body > p> img:only-child)
 velanai.com##.sidebar.s2 .AdWidget_ImageWidget
 ambalanews24.com##.sidebarVoteAd
-kalikadainik.com,khabarnp.com,sawalnepal.com,tarunnobd24.com,todaykhoj.com##.sidebar__ads
+kalikadainik.com,khabarnp.com,tarunnobd24.com,todaykhoj.com##.sidebar__ads
 dinakaran.com##.sidebar_adocde
 onlinerapti.com##.sidebar_block
 anmolkhabar.com,hetaudatoday.com,kolhabinews.com,lalkhabar.com,lokkhabar.com##.sidebar_top_Ad
@@ -3175,6 +3176,7 @@ abcnews.media,bijoybangladesh.com,dabangrajdhani.in,dailydhaka24.com,dainikteleg
 nittaa.com##.smashwords-widget
 omkartimes.com##.sn-ad-box
 deshpradeshnews.com##.sn-below-slider
+sawalnepal.com##.sn-reference-ads
 banglalive.com##.sny-ads-panel
 kurunews.com##.sora-ads-full
 kaumudiplus.com##.sp-ad-row
@@ -3544,7 +3546,7 @@ crimenewsnepal.com##.topAdvertisementWrapper
 newsagencyindia.com##.topHeaderAd
 banglatribune.com##.topLeaderBoardAdHome
 hindi.pardaphash.com,indiavoice.com,rninews.co.in##.topRightAdSec
-ournewscrew.com,pahilokhabar.com,sawalnepal.com##.top__advertisement
+ournewscrew.com,pahilokhabar.com##.top__advertisement
 janasarokar.com,munalnews.com##.top__header__ads
 biniyogbarta.com,doshdik.com,janomot.com##.top_add
 upkikhabar.com##.top_addarea
@@ -4059,6 +4061,7 @@ nepaltoday.com.np##[alt="add"]
 nepaltimes.net##[alt="body Ad"]
 pbpunjab.com##[alt="pbpunjab ad banner image"]
 anweshanam.com,southlive.in##[aria-label="Advertisement"]
+sawalnepal.com##[class$="-ad"]
 ejanakpurtoday.com##[class$="-ads"]
 gunjankhabar.com,seroferonews.com##[class$="_ads"]
 yoyocial.news##[class*="  ad-"]
@@ -4154,6 +4157,7 @@ sarabangla.net##[class^="sb-ad-panel"]
 hamromat.com,koshiparionline.com##[class^="sgpb-"]
 mediacops.in##[data-ad-channel]
 gujaratsamachar.com,vijayavani.net##[data-ad-id]
+sawalnepal.com##[data-ad-slot]
 amadersundarban24.com,attariyaonline.com,citizenvoice.in,ebikalpadainik.com,setohimalnews.com,telugumuchatlu.com,thedhakatimes.com,theutkal.in##[data-adid]
 chennaisudar.in,ctgpratidin.com,gurukulnews.com,infosamachar.com,nepaljanakhabar.com,newsnepalhd.com,setoshikhar.com##[data-adid] img
 positiveindia.net.in##[data-adid]:has(> img)
