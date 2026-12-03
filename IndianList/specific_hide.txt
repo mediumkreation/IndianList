@@ -1174,7 +1174,7 @@ u71news.com##.add-right
 evartha.in,garshomonline.com##.add-row
 dainiktribuneonline.com,netizennepal.com,thebengalitimes.com##.add-sec
 nepalpostdainik.com##.add-sect
-bdsangbad.com,bdsomachar24.com,chandraganjprotidin.com,dinajpur24.com,dristyprotidin.com,greentvbangla.com,malayalam.indiatoday.in,malisamajsocial.com,newsvisionbd.com,probashbarta.com,sangbadalochona.com,somoyersangbad.com,telegramnews24.net,thebengalitimes.com,virakesari.lk##.add-section
+bdsangbad.com,bdsomachar24.com,chandraganjprotidin.com,dailynewsbd24.com,dinajpur24.com,dristyprotidin.com,greentvbangla.com,malayalam.indiatoday.in,malisamajsocial.com,newsvisionbd.com,probashbarta.com,sangbadalochona.com,somoyersangbad.com,telegramnews24.net,thebengalitimes.com,virakesari.lk##.add-section
 moulvibazar24.com,newsdnntv.com##.add-section img
 shahoshikantho.com##.add-section img:not([src*="hotline-1024x160.jpg"])
 nandighoshatv.com##.add-section-home.right
@@ -5072,7 +5072,7 @@ trttamilolli.com##img[alt="SAT"]
 eyenewsbd.com##img[alt="ad image"]
 deshabhimani.com,knanayaworld.com,newsarchives24.com,ujyaaloonline.com##img[alt="ad"]
 kolomerkotha.com##img[alt="ad300"]
-dailyrangpur.com,dainikvatibangla.com,dinajpur24.com,durantabarta.com,kolomerkotha.com,nobojagorontv.com,pakundiapratidin.com,swadhinbangla.com##img[alt="ad728"]
+dailynewsbd24.com,dailyrangpur.com,dainikvatibangla.com,dinajpur24.com,durantabarta.com,kolomerkotha.com,nobojagorontv.com,pakundiapratidin.com,swadhinbangla.com##img[alt="ad728"]
 buxaruptodate.com##img[alt="add buxar"]
 buxaruptodate.com##img[alt="ads buxar"]
 aapkiummid.com,agriview24.com,manobkantha.com.bd##img[alt="ads"]
