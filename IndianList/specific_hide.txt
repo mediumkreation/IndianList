@@ -3220,6 +3220,7 @@ citysandesh.com##.stickey-side .no-bod img
 loksevanews24.com##.sticky .w-full.aspect-square
 loksevanews24.com##.sticky .w-full.my-2
 lastnewsbd.com##.sticky > div:nth-child(2)
+sharenews24.com##.sticky-ad-fresh
 himachalabhiabhi.com##.sticky-button
 calcuttatelevisionnetwork.in##.sticky-md-top img
 hindinews24daily.com##.sticky-sidebar .widget_custom_html
