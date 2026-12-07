@@ -3875,6 +3875,7 @@ azadhindlive24.com,dailybihar.in,jaybharatnews.com##.wonderplugincarousel
 dainiklokdarpan.com,joharjharkhandsandesh.com,thenewswall.in##.wonderplugincarousel-container
 delhiuptodate.com,fbdnews.com,nationalcapitaltimes.com,pnews.co.in##.wonderpluginslider
 asiantimes.in,chhattisgarhvaibhav.com,himachalreport.com,khabarantar.in,madhyapradeshdarshan.com,namastepurvanchal.in,news9india.in,realbulletin.in##.wonderpluginslider-container
+hmnewsindia.com##.wonderpluginslider-container-2
 lotpot.com##.wow
 allnewsbharat.com##.wow.single_sidebar
 deshshamachar.com##.wp-ad-box
@@ -4064,6 +4065,7 @@ nepaltoday.com.np##[alt="add"]
 nepaltimes.net##[alt="body Ad"]
 pbpunjab.com##[alt="pbpunjab ad banner image"]
 anweshanam.com,southlive.in,telugupopular.com##[aria-label="Advertisement"]
+hmnewsindia.com##[aria-label="Advertisements"]
 sawalnepal.com##[class$="-ad"]
 ejanakpurtoday.com##[class$="-ads"]
 gunjankhabar.com,seroferonews.com##[class$="_ads"]
