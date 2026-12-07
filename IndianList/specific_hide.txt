@@ -595,6 +595,7 @@ chhapratoday.com###pg-22-5
 karmalamadhanews24.com###pg-38-7
 kusenews.com###pgc-7-1-1
 lokmat.com###photoBanner
+epunyanagari.com###pn-ad-overlay
 jugantor.com###popAd
 dineshkhabar.com###popBlkAd
 amadershomoy.com###popUp
@@ -617,6 +618,7 @@ purbashabd24.com###primary-sidebar
 kalantor24.com###promotion
 aagyakhabar.com,emadheshtoday.com###protech_ads_roadblock-ad
 himachal.punjabkesari.in###prrt
+epunyanagari.com###punyanagariVideoAd
 koyilandydiary.com###random-image
 akhandbharatsamachar.com###recent-boxes2
 goodnewsbharat.com###recent-post-slider-1
@@ -2889,6 +2891,7 @@ nakkheeran.in##.publive-slot-span
 athavannews.com##.pum
 bangabarta.com,cinemapressclub.com,dhadingupdate.com,industryhit.com,janayugomonline.com,kanakaionline.com,nepalpostdaily.com,onnnepal.com,pratidindaily.com,samajjagran.in,satyadeepsandesh.com,thejharokha.com,thinakaran.lk##.pum-content
 punjabnewslive.co.in##.punja-widget
+epunyanagari.com##.punyanagari-top-ad
 bharatheadline.in##.pv-ad-label-top
 indiatimes.com##.pwa-deals
 news18.com##.pwa_add
