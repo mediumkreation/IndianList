@@ -11,7 +11,7 @@ odiascraps.info###HP_O_LHS_7 > div:nth-child(-n+5)
 actionnews.in,adrasaka.com,allahabadkhabar.com,apnahimachalapnishaan.in,balotranewstrack.com,ceylonmuslim.com,gossiplankanews.com,hamaramahanagar.in,kanaighatnews.com,kathiravan.com,khantinews.blogspot.com,lankamurasu.com,localmarathi.in,marudharabharti.com,newssapata.com,rajsamachar.com,sahibganjnews.com,tapnewsindia.com,topbharat.in,unmaikal.com###HTML1
 bhopalsamachar.com,cnblive.com,ekumaon.com,ezhomelive.com,jaldhakanews.com,maipokharinews.com,media24media.com,sahityarachana.com###HTML10
 jaldhakanews.com###HTML101
-99samacharexpress.in,bhopalsamachar.com,dailyhealthletters.com,ekusheymedia.com,gossip99.com,khantinews.blogspot.com,liveaaryaavart.com,maipokharinews.com,newscity.co.in,npnews.co.in###HTML11
+99samacharexpress.in,bhopalsamachar.com,chilahatiweb.com,dailyhealthletters.com,ekusheymedia.com,gossip99.com,khantinews.blogspot.com,liveaaryaavart.com,maipokharinews.com,newscity.co.in,npnews.co.in###HTML11
 dailyhealthletters.com,india2daynews.com,khabarexpertnews.in,liveaaryaavart.com,mathagal.net###HTML12
 jaldhakanews.com###HTML123
 nawadalive.com,thattungal.com###HTML13
@@ -22,7 +22,7 @@ abtakapakesath.com,rashtrasamarpan.com,thattungal.com###HTML18
 obolokon24.com,openmalayalam.com,spyviewnews.in,tamilarul.net###HTML19
 banglarawaj.com,chilahatiweb.com,importmirror.com,kagojlive.blogspot.com,khabarexpertnews.in,kushiyaranews.com,marudharabharti.com,publicnewshindi.com,rsnews24live.xyz,sahibganjnews.com,samjhobharat.com,tistanews24.com,upayuktha.com,vidhikawaj.com,vidhikawaj.in###HTML2
 24upnews.com###HTML2 .separator img
-backtobollywood.com,gossiplankanews.com###HTML20
+backtobollywood.com,chilahatiweb.com,gossiplankanews.com###HTML20
 chahalpahal.in###HTML200
 kurunews.com,madhurdarpan.com,sebahotnews.org###HTML21
 atalnews24.com,gidhaur.com###HTML24
@@ -35,10 +35,13 @@ himachalmedia.co###HTML31
 atalnews24.com,himachalmedia.co###HTML32
 99samacharexpress.in,kurunews.com,yerahajawab.in###HTML33
 gramsamachar.com###HTML34
+chilahatiweb.com###HTML35
+chilahatiweb.com###HTML36
 36kaakda.in,99samacharexpress.in,battirepnews.com,chilahatiweb.com,cnblive.com,ekumaon.com,eluvannews.com,gossiplankanews.com,kanaighatnews.com,kolhapurlive.in,malwalive.com,media24media.com,nbcbangla.com,tamilarul.net###HTML4
 livenewsexpress.in,tamilarul.net###HTML40
 tamilarul.net###HTML42
 nallezhuth.com###HTML44
+chilahatiweb.com###HTML45
 36kaakda.in,99samacharexpress.in,abtakapakesath.com,atalnews24.com,battinews.com,chapainawabganjnews.com,chilahatiweb.com,eelanesan.com,hellodharnews.com,ladbharol.com,malabarflash.com,media24media.com,shivpurifirst.com,tapnewsindia.com,topbharat.in,visarnews.com###HTML5
 atalnews24.com,ezhomelive.com,gossip99.com,kd24news.in,mathagal.net,media24media.com,rashtrasamarpan.com,shivpurifirst.com,taazakhoj.com,topbharat.in###HTML6
 chapainawabganjnews.com,hellodharnews.com,liveaaryaavart.com,livebihar24news.com,shivpurifirst.com,vyganews.com###HTML7
