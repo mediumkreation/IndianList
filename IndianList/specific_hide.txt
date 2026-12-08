@@ -101,6 +101,7 @@ tistanews24.com###adbreakingnews
 editorjee.com###addheaderbanner
 professorsbd.com###addv
 khabor.com###adgshp985719811
+uttorbangla.com###adm-container-450
 maihugodda.com###adoverlay
 tistanews24.com###adpost
 malayalamdaily.in###adrotate-wrapper
@@ -1061,7 +1062,7 @@ bizshala.com,mttvindia.com##.ad-banner-img
 dailymatribhumi.com##.ad-banner-item
 kannurnewsonline.in##.ad-bar-section
 dainikayodhyatimes.in##.ad-close
-aaroananda.com,chatganrbani.com,dailykaratoa.com,dinamani.com,hnn24x7.com,hulchalnews24.com,ichowk.in,jandarshannews.in,navbharatlive.com,nethnews.lk,news18.com,pangighatidanikapatrika.in,saralpatrika.com,uttorbangla.com,vaartha.com##.ad-container
+aaroananda.com,chatganrbani.com,dailykaratoa.com,dinamani.com,hnn24x7.com,hulchalnews24.com,ichowk.in,jandarshannews.in,navbharatlive.com,nethnews.lk,news18.com,pangighatidanikapatrika.in,saralpatrika.com,vaartha.com##.ad-container
 cityliveindia.com,samaynews24.com##.ad-div
 bagmativoice.com##.ad-home
 ehimalayatimes.com,nepalmamila.com,newsroomme.com,shubhakhabar.com##.ad-img
@@ -1966,8 +1967,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-kasaragodchannel.com#@#.elementor-widget-shortcode
 damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
+kasaragodchannel.com#@#.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -2637,6 +2638,7 @@ onlinepatrika.com##.mt-2 img
 azhimukham.com,damaulionline.com##.mt-3
 dailyprovatbela.com##.mt-3 .wp-block-image
 dailyusharbani.com,prothomsurjadoy.com,rangpur24.com,sokalershironam.com,swadhinbangla.com##.mt-3 > img
+uttorbangla.com##.mt-3 img
 yugantarkhabar.com##.mt15 > a img
 sandhannews.com##.mtphr-dnt-widget
 dcnewsbd.com##.mujib_logo
@@ -4062,7 +4064,7 @@ samvadbharatnews.com##[alt*="Advertise"]
 varta24live.com##[alt*="Advertisement"]
 lionexpress.in##[alt*="Bilonaa Art"]
 khabarpost.com##[alt="Ads"]
-anweshanam.com,banijyapost.com,cgwebnews.in,ibc24.in,khabargaon.com,madhyom.com,nepaltimes.net,newscircle.in,publicnext.com,unitednewskannada.com,vorerbangladesh.com##[alt="Advertisement"]
+anweshanam.com,banijyapost.com,cgwebnews.in,ibc24.in,khabargaon.com,madhyom.com,nepaltimes.net,newscircle.in,publicnext.com,unitednewskannada.com,uttorbangla.com,vorerbangladesh.com##[alt="Advertisement"]
 ramroonline.com##[alt="RG Creations - Vertical Ad"]
 tamilvanakkam.com##[alt="Short Term Rental - Toronto"]
 prothomsurjadoy.com##[alt="ad728"]
@@ -4412,7 +4414,6 @@ bankingkhabar.com##a[target="_blank"] img:not([src*="icons"])
 bharatiyadigitalnews.in##a[target="_blank"] img:only-child
 ichchhakamananews.com##a[target="_blank"] img[alt="images"]
 newsajako.com##a[target="_blank"] img[src*=".gif"]
-uttorbangla.com##a[target="_blank"] img[src*="_original_"]
 nayasadak.com##a[target="_blank"]:has(> img[alt="images"])
 janayugomonline.com##a[target="_blank"]:not(.btn) > img
 cinepati.com##a[target="_blank"]:not(a[href*="cinepati"])
