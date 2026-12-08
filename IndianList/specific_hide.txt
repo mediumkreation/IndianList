@@ -2886,7 +2886,7 @@ doodhmati.com##.protech_ads_sidebar
 viswamvoice.com##.psv_ad_content
 neemuchlive.com##.pt_magazine_widget_social marquee
 eisamay.com##.pubLeaderboard
-asomiyapratidin.in,grehlakshmi.com,kalakaumudi.com,mayapuri.com,sathyamonline.com##.publive-dynamic-container
+asomiyapratidin.in,grehlakshmi.com,kalakaumudi.com,mayapuri.com,polimernews.com,sathyamonline.com##.publive-dynamic-container
 odishareporter.in##.publive-dynamic-container:has(> div[id^="div-gpt-ad-"])
 sambad.in##.publive-dynamic-container:has(div[id^="div-gpt-ad"])
 nakkheeran.in##.publive-slot-span
