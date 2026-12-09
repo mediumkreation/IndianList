@@ -1970,8 +1970,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-kasaragodchannel.com#@#.elementor-widget-shortcode
 damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
+kasaragodchannel.com#@#.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -2827,7 +2827,7 @@ jamalpurlive.com##.popbox
 dhadingnews.com,dinamina.lk##.popmake-content
 dhangadhikhabar.com##.popover-ad
 ranchiexpress.com##.popular-section.pt-50
-bharatiyadigitalnews.in,divaina.lk##.popup
+bharatiyadigitalnews.in##.popup
 kathir.news##.popup-ad-content-wrap
 bartakontho.com##.popup-wrpp
 bonikbarta.net##.popupCloseButton
@@ -4154,7 +4154,7 @@ ap7am.com##[class*="pr-"]
 britantnews.com##[class*="protech-banner-ads"] img
 britantnews.com##[class*="protech-sticky"] img.image
 hindi.news24online.com##[class*="rhsAds"]
-afnainews.com,eadarsha.com,ebikalpadainik.com,gandakipatra.com,hdibharat.com,livemumbaimitra.com,madhesh24.com,parbatnews.com,sudurkhabar.com,tajavarthalu.in##[class*="sgpb-"]
+afnainews.com,divaina.lk,eadarsha.com,ebikalpadainik.com,gandakipatra.com,hdibharat.com,livemumbaimitra.com,madhesh24.com,parbatnews.com,sudurkhabar.com,tajavarthalu.in##[class*="sgpb-"]
 kirandoot.com##[class*="sidebar"] aside.widget_text
 chetanaonline.com##[class*="single-ad-"]
 upayuktha.com##[class*="slider-"]
