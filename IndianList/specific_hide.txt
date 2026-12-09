@@ -716,6 +716,7 @@ rjfnews.com###sidebar > .widget_media_image
 madhurdarpan.com###sidebar-container .widget.Image
 upayuktha.com###sidebar-container .widget.Image:not(#Image100)
 veerdharanews.com###sidebar-footer-4
+eveningkerala.com###sidebar-primary .widget_block
 biharaaptak.com###sidebar-primary .widget_custom_html
 haryananewsonline.com###sidebar-primary-sidebar
 veerdharanews.com###sidebar-primary-sidebar .widget:has(div[data-adid]:not([data-type="custom_code"]))
@@ -1899,6 +1900,7 @@ uukmanews.com##.each-side-ads > a
 prothomsokal24.com##.eclipsewh-ad-content
 aajtak.in##.editorial-banner
 rupalibangladesh.com##.eid-magazine-2026
+eveningkerala.com##.ek-ad-wrap
 jaijaikal.com##.elementor-12 .elementor-widget-image
 pnpnews.in##.elementor-32 .elementor-widget-shortcode
 mpcnews.in##.elementor-41 .elementor-widget-text-editor
@@ -2562,7 +2564,7 @@ bastarkiaawaz.in##.masscie-marquee-wrap
 navbharattimes.indiatimes.com,vijaykarnataka.com##.mastHeadData
 ayushindianews.com##.master-slider
 newshubinsight.in,newsspecial.in##.master-slider-main-widget
-awajnews.com,eveningkerala.com,popcornkannada.com,veerdharanews.com##.master-slider-parent
+awajnews.com,popcornkannada.com,veerdharanews.com##.master-slider-parent
 kanjirappallyreporters.com##.masthead-header-banner
 digitalkhabar.com##.masthead-middle-header .site-header-right
 bonikbarta.com##.max-h-full
