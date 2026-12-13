@@ -3603,6 +3603,7 @@ newstm.in##.tp[id^="Article"]
 damstv.com,meroonline.com##.tr-ad
 24newspress.com,polikai.com,swapnilsansar.org##.tr_e3lan-widget
 onlinekhabar.com##.tribox-add
+kannadadunia.com##.tv-ad-wrap
 kannadadunia.com##.tv-lazy-ad
 mhone.in##.two-ads
 dailybangladeshmedia.com##.two_advertisement
