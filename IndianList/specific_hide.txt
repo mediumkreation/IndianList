@@ -1540,6 +1540,7 @@ paathoknews.com##.better-ads-listitemad
 4pmnewsonline.com##.betteradscontainer
 mathrubhumi.com##.bg-adBackground
 humsamvet.com##.bg-color-gray-fot
+dailyadin.com##.bg-gray-200
 ajkerpatrika.com##.bg-gray-50
 dailyamardesh.com##.bg-gray-50[class*=" w-[160px]"]
 janpadnewslive.com##.bg-gray:has(> .swiper)
@@ -4147,6 +4148,7 @@ cinema.dinamalar.com##[class*="h-[286px]"]
 dainikhawk.com##[class*="hawk-ad-"]
 sangbad.net##[class*="insaafAd"]
 khabarmantra.net##[class*="km-ad-"]
+dailyadin.com##[class*="lg:justify-self-center"]
 gsnewsbd.com##[class*="max-w-"] img:not([alt="logo"])
 drishyam.news##[class*="min-h-[100px]"]
 newsworldweb.in##[class*="min-h-[120px]"]
