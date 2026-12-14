@@ -1553,7 +1553,6 @@ timesnowhindi.com,timesnowmarathi.com##.bggrayAd
 lalkhabar.com##.bichar
 bidrohee.com##.bidro-content_4
 anytechtune.com##.big-add
-sonalinews.com##.big-banner-left
 bangla71news.com,banglarjamin24.com,crimeexpressbd.com,satkhiraprotidin.net,sobkhobar.com##.biggapon
 capitallivenews.com##.bignews_slider
 mediapunjab.com##.bigposter
@@ -3187,7 +3186,6 @@ gorkhalikhabar.com##.sm-main-adv-box
 rashtranayaknews.com##.small-adv
 reportersnepal.com##.small-arthik-widget
 agaminews.com##.small-banner-2
-sonalinews.com##.small-side-banner-wrapper
 ajkerprosongo.com##.smart-banner
 newsdeskkannada.com##.smart-head-mid .h-text
 kundapraa.com##.smart-head-row .h-text img
@@ -4107,7 +4105,7 @@ raftaar.in,telugutimes.net##[class*="-add-"]
 abpcrimenews.com##[class*="-ads"]
 epaper.samyukthakarnataka.com,epaperdainikaikya.com,kpepaper.asianetnews.com##[class*="-ads-"]
 titopati.com##[class*="-adv"]
-amaderkhobor24.com,shomoyerkhabor24.com,tv19online.com##[class*="-banner"]
+amaderkhobor24.com,shomoyerkhabor24.com,sonalinews.com,tv19online.com##[class*="-banner"]
 ekusheysangbad.com##[class*="-banner"]:not(.culture-banner-1)
 channelionline.com##[class*="AdSlot_slot__"]
 vikatan.com##[class*="__ad"]
