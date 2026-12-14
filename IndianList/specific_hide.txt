@@ -406,7 +406,7 @@ newsview.lk###headerright
 bspabla.com###heatmapthemead-primary-sidebar
 sachkaujala.com###herald_video_widget-2
 bhopalsamachar.com,shivpurifirst.com,uttarakhandhindinews.in###home-ads
-bijoyeralo.com,dailyusharbani.com,kalerkotha.com,kalerpost.com,prothomsurjadoy.com,rangpur24.com,sokalershironam.com,swadhinbangla.com###home-online-poll
+bijoyeralo.com,dailyusharbani.com,globalsylhet24.com,kalerkotha.com,kalerpost.com,prothomsurjadoy.com,rangpur24.com,sokalershironam.com,swadhinbangla.com###home-online-poll
 uttareralo24.com###home_page_ad
 apkhabar.com,fonijkorea.net,khaptadmalikanews.com,neelkanthafm.com,nirakarankhabar.com,prabhatpheri.com.np###homeads
 dainikvatibangla.com###id
@@ -5098,6 +5098,7 @@ trttamilolli.com##img[alt="SAT"]
 eyenewsbd.com##img[alt="ad image"]
 deshabhimani.com,knanayaworld.com,newsarchives24.com,ujyaaloonline.com##img[alt="ad"]
 kolomerkotha.com##img[alt="ad300"]
+globalsylhet24.com##img[alt="ad600"]
 dailynewsbd24.com,dailyrangpur.com,dainikvatibangla.com,dinajpur24.com,durantabarta.com,kolomerkotha.com,nobojagorontv.com,pakundiapratidin.com,swadhinbangla.com##img[alt="ad728"]
 buxaruptodate.com##img[alt="add buxar"]
 buxaruptodate.com##img[alt="ads buxar"]
