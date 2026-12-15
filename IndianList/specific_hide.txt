@@ -37,13 +37,13 @@ atalnews24.com,himachalmedia.co###HTML32
 gramsamachar.com###HTML34
 chilahatiweb.com###HTML35
 chilahatiweb.com###HTML36
-36kaakda.in,99samacharexpress.in,battirepnews.com,chilahatiweb.com,cnblive.com,ekumaon.com,eluvannews.com,gossiplankanews.com,kanaighatnews.com,kolhapurlive.in,malwalive.com,media24media.com,nbcbangla.com,tamilarul.net###HTML4
+36kaakda.in,99samacharexpress.in,battirepnews.com,chilahatiweb.com,cnblive.com,ekumaon.com,eluvannews.com,gossiplankanews.com,kalvikural.net,kanaighatnews.com,kolhapurlive.in,malwalive.com,media24media.com,nbcbangla.com,tamilarul.net###HTML4
 livenewsexpress.in,tamilarul.net###HTML40
 tamilarul.net###HTML42
 nallezhuth.com###HTML44
 chilahatiweb.com###HTML45
 36kaakda.in,99samacharexpress.in,abtakapakesath.com,atalnews24.com,battinews.com,chapainawabganjnews.com,chilahatiweb.com,eelanesan.com,hellodharnews.com,ladbharol.com,malabarflash.com,media24media.com,shivpurifirst.com,tapnewsindia.com,topbharat.in,visarnews.com###HTML5
-atalnews24.com,ezhomelive.com,gossip99.com,kd24news.in,mathagal.net,media24media.com,rashtrasamarpan.com,shivpurifirst.com,taazakhoj.com,topbharat.in###HTML6
+atalnews24.com,ezhomelive.com,gossip99.com,kalvikural.net,kd24news.in,mathagal.net,media24media.com,rashtrasamarpan.com,shivpurifirst.com,taazakhoj.com,topbharat.in###HTML6
 chapainawabganjnews.com,hellodharnews.com,liveaaryaavart.com,livebihar24news.com,shivpurifirst.com,vyganews.com###HTML7
 atalnews24.com,dailyhealthletters.com,gramsamachar.com,india2daynews.com,jaldhakanews.com,khantinews.blogspot.com,newssapata.com,nunworajasthan.co.in,rajsamachar.com,rashtrasamarpan.com,rknewsofindia.com,shaharaman.com,shomoysangbad.com,tonnalukal.com###HTML8
 balotranewstrack.com###HTML860
@@ -3522,6 +3522,7 @@ somoyerkontha.com##.themesBazar_widget > .textwidget
 banglarchithi.com,hakkatha.com,khosbasbarta.com,muradnagarbarta24.com,ournews24.com##.themesBazar_widget img
 thepubliclivenews.in##.thepu-content
 thestellarnews.com##.thest-widget
+kalvikural.net##.thetoppbt
 entevarthakal.com##.third_section_ads
 arthatantra.com##.this_block a img
 sangalokhabar.com##.three-col-ads
