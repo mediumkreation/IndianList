@@ -4111,6 +4111,7 @@ titopati.com##[class*="-adv"]
 amaderkhobor24.com,shomoyerkhabor24.com,sonalinews.com,tv19online.com##[class*="-banner"]
 ekusheysangbad.com##[class*="-banner"]:not(.culture-banner-1)
 channelionline.com##[class*="AdSlot_slot__"]
+tamil.timesnownews.com##[class*="ArticleShow_container__"]
 vikatan.com##[class*="__ad"]
 aagyakhabar.com,emadheshtoday.com,garimakhabar.com,khabarmadhesh.com,madheshonline.com,nagarikpana.com,publicsandesh.com,sagarmathakhabar.com,vanipress.com,yuwadaily.com##[class*="__ads"]
 ekhabarnet.com##[class*="__ads"] img
