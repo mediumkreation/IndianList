@@ -2147,6 +2147,7 @@ samadhannews.com##.full-bann
 safalkhabar.com##.full-banner
 nepalsamaya.com,prabhabonline.com##.full-bigyaapan
 baahrakhari.com,capitalnepal.com,nepallive.com##.full-bigyapan
+safalkhabar.com##.full-promo img
 sylhetnewsbd.com##.full-site > .container .widget_media_image
 emountaintv.com##.full-width-bigyapan-wrapper
 biratkhabar.com##.full-with-add
