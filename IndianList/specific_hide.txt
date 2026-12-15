@@ -5249,7 +5249,7 @@ thefollowup.in##section.bg-light
 newstodaytamil.in##section.py-2
 themirrorbangla.com##section.reveal img
 tamiltradepost.com##section.slider-sec
-ainakhabar.com,amsanchar.com,arthapath.com,bikastimes.com,bizkhabar.com,dainikonline.com,deshkonews.com,drishtinews.com,etajakhabar.com,gaunbeshi.com,ghatanarabichar.com,harekpalnews.com,ijalas.com,imagekhabar.com,khabarghar.com,khabarhub.com,khabarkura.com,khasokhas.com,lalitkhabar.com,mayadevionline.com,mntvonline.com,momnepal.com,narayanionline.com,nepalpatra.com,newsofnepal.com,onlinepana.com,pariwartankhabar.com,sabastaentertainment.com,sallerikhabar.com,taksarnews.com,thenepaltop.com##section.widget
+ainakhabar.com,amsanchar.com,arthapath.com,bikastimes.com,bizkhabar.com,dainikonline.com,deshkonews.com,drishtinews.com,etajakhabar.com,gaunbeshi.com,ghatanarabichar.com,harekpalnews.com,ijalas.com,imagekhabar.com,khabarghar.com,khabarhub.com,khabarkura.com,khasokhas.com,lalitkhabar.com,lokpath.com,mayadevionline.com,mntvonline.com,momnepal.com,narayanionline.com,nepalpatra.com,newsofnepal.com,onlinepana.com,pariwartankhabar.com,sabastaentertainment.com,sallerikhabar.com,taksarnews.com,thenepaltop.com##section.widget
 bizpati.com,suryakhabar.com,thuloparda.com##section.widget > figure
 abcnepal.tv,chakrapath.com,dainiknepal.com,kendrabindu.com,notebazar.com,onlinetvnepal.com,peoplenepal.com,puleso.com,sailungonline.com##section.widget figure
 actpronepal.com,janaandolan.com,sherpakhabar.com##section.widget figure img
@@ -5258,7 +5258,7 @@ nayapage.com##section.widget img:not(.wp-image-243554)
 jagarannews.com##section.widget img:not(.wp-image-85373)
 newspolar.com##section.widget img:not(.wp-image-85386):not(.wp-image-87331)
 nagariktimes.com##section.widget img:not([src*="NT-Digital-New1-1.jpg"])
-everesttimesnews.com,kathmandupati.com,lokpath.com##section.widget img:only-child
+everesttimesnews.com,kathmandupati.com##section.widget img:only-child
 dainikbharat24.com##section.widget_block
 overlook.co.in##section.widget_block:has(> p > ins)
 bidrohee.com,drukpadam.com,uttarkal.com##section.widget_custom_html
