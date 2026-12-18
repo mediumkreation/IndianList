@@ -2170,7 +2170,7 @@ bangladesherkhabor.net##.gallery
 pardaphash.com##.gallery-ads
 dainikdeshersathe.com##.gallery_section
 dcnepal.com,karobardaily.com,khullamanch.com,makalukhabar.com##.gam-ad-position-wrap
-emailkhabar.com,khullamanch.com,nawalpurtimes.com,nepalihealth.com##.gam-each-ad
+emailkhabar.com,khabarkhurak.com,khullamanch.com,nawalpurtimes.com,nepalihealth.com##.gam-each-ad
 nepalwatch.com##.gam-each-caad:not(#gam-ad-13):not(#gam-ad-15)
 nepalpress.com##.gam-each-npad
 dainikbhaskarup.com##.gb-block-image-116f077e
