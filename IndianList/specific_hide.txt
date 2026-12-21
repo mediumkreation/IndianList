@@ -2572,6 +2572,7 @@ navbharattimes.indiatimes.com,vijaykarnataka.com##.mastHeadData
 ayushindianews.com##.master-slider
 newshubinsight.in,newsspecial.in##.master-slider-main-widget
 awajnews.com,popcornkannada.com,veerdharanews.com##.master-slider-parent
+halehulchal.in##.masthead-banner
 kanjirappallyreporters.com##.masthead-header-banner
 digitalkhabar.com##.masthead-middle-header .site-header-right
 bonikbarta.com##.max-h-full
