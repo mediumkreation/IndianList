@@ -1560,7 +1560,7 @@ bangla71news.com,banglarjamin24.com,crimeexpressbd.com,satkhiraprotidin.net,sobk
 capitallivenews.com##.bignews_slider
 mediapunjab.com##.bigposter
 janatapati.com##.bigyaapan
-dalitonline.com,himalkhabar.com,nayadainiki.com,nepalhealthnews.com##.bigyaapan-box
+dalitonline.com,himalkhabar.com,nayadainiki.com,nepalhealthnews.com,nepallive.com##.bigyaapan-box
 baahrakhari.com,himalkhabar.com##.bigyaapan-item
 baahrakhari.com,dekhapadhi.com,himaldainik.com,news24nepal.com##.bigyaapan-section
 nepaltoday.com.np##.bigyapaan
@@ -2402,7 +2402,7 @@ globalmalayalam.com##.innerAdColum
 innews16.com##.innew-before-content
 innews16.com##.innew-widget
 khabarmukam.com##.insd-advert
-capitalnepal.com,mahilaswasthya.com,setokhari.com##.insert-ad
+capitalnepal.com,mahilaswasthya.com,nepallive.com,setokhari.com##.insert-ad
 amaderbarta.net,dainikshiksha.com##.inside-ad-container
 asiannewsbharat.com,bankura24x7.com,bhilwarahalchal.com,hamdardmediagroup.com,janjwar.com,jantakiawaz.org,madhyamam.com,manatelangana.news,maxmaharashtra.com,maxwoman.in,mediaoneonline.com,nayanjagriti.com,newsplus21.com,newstrack.com,npg.news,rewariyasat.com,telugugateway.com,telugupost.com##.inside-post-ad
 filmchilive.com##.inside-post-ad-1
