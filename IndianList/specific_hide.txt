@@ -933,6 +933,7 @@ mp1news.com###widget-sidebar-2 ~ .widget:not(#widget-sidebar-14)
 bharatvarshnews18.com###widget-sidebar-279
 atalstambh.com,hakikatnews.com,mpkhabar.com###widget-sidebar-3
 khabarpradesh.com###widget-sidebar-4
+indiatv18.com###widget-sidebar-5
 indiatv18.com###widget-sidebar-7
 samakalikamalayalam.com###widget-topads
 gujaratvaibhav.com###widget4
@@ -1979,8 +1980,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-kasaragodchannel.com#@#.elementor-widget-shortcode
 damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
+kasaragodchannel.com#@#.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -4067,6 +4068,7 @@ punjabistoryline.com##.wrapadd-300x250
 arthasansar.com##.wrapper.text-center img
 dainikreporters.com,dalhousiehulchul.com##.ws-ad-container
 shabdsaransh.com##.ws-block img:only-child
+indiatv18.com##.ws-block-body > a img
 aajkasamay.com##.ws-block-body > a[href=""]
 janghatna.com##.ws-block-body a img:not([src*="dj.JPG"])
 gannayaknews.com##.ws-block[id^="th-sb-ad-block"]
