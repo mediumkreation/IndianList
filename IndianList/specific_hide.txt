@@ -4101,7 +4101,7 @@ kashishnews.com##[alt="add image"]
 nepaltoday.com.np##[alt="add"]
 nepaltimes.net##[alt="body Ad"]
 pbpunjab.com##[alt="pbpunjab ad banner image"]
-anweshanam.com,gujaratmitra.in,southlive.in,telugupopular.com##[aria-label="Advertisement"]
+anweshanam.com,gujaratmitra.in,kannadaprabha.com,southlive.in,telugupopular.com##[aria-label="Advertisement"]
 hmnewsindia.com##[aria-label="Advertisements"]
 sawalnepal.com##[class$="-ad"]
 ejanakpurtoday.com##[class$="-ads"]
@@ -4289,6 +4289,7 @@ dailyusharbani.com,rangpur24.com,totthopratidin.com##[style*="min-width: 320px;"
 bengali.oneindia.com##[style="min-height: 250px;"]
 gujaratsamachar.com##[style="min-height: 400px;"]
 malayalam.timesnownews.com##[style="min-height:181px"]
+kannadaprabha.com##[style="min-height:300px"]
 bd-journal.com##[style="text-align:center"] img
 otvkhabar.in##[style="width:300px;height:250px;"]
 gnttv.com,ibctamil.com##[tbl-feed-card]:has(.trc-content-sponsored)
@@ -4601,6 +4602,7 @@ indotimes.com.au##div:has(> div > p > ins.adsbygoogle)
 atalhind.com##div:has(> div > p >.adsbygoogle)
 momainews.com##div:has(> div > span[name="adchoicehtml"])
 newscreation.in##div:has(> div[class$="-content"] > [class*="banner"])
+kannadaprabha.com##div:has(> div[class*="-ad-"])
 eisamay.com##div:has(> div[class*="widget-m__"]):not([class^="text-story"])
 indiatimes.com,vijaykarnataka.com##div:has(> div[data-native-ad])
 andhrajyothy.com##div:has(> div[id*="-ad-"])
