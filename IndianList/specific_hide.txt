@@ -1127,6 +1127,8 @@ enlightnews.com##.ad_squar
 bdtimesnews.com##.ad_text_box
 udayavani.com##.ad_text_div
 outlookhindi.com##.ad_unit_728x90
+uttarakhandjanadesh.in##.adadlabel
+uttarakhandjanadesh.in##.adafter-content
 corporatenepal.com,merofilm.com##.adalytics_ad
 ekagaj.com,farakdhar.com,mynewsnepal.com,purbelinews.com,ukeraa.com##.adalyticsblock
 barnanmedia.com##.adalyticsblock img:not([src*="newbarnan_"])
@@ -2206,7 +2208,7 @@ timenews.co.in##.google_ads_section
 sakshi.com##.google_ads_wrap
 faridabadnews.live##.googlepublisherads
 steelcity.online##.gov-ad-wrapper
-citynewshaldwani.com,darpannews.net##.govt_ad
+citynewshaldwani.com,darpannews.net,uttarakhandjanadesh.in##.govt_ad
 grandnews.in##.grand-after-content_2
 kayalpatnam.com##.greytext
 lifeglint.com##.gsc-image
