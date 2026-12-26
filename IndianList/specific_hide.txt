@@ -1985,8 +1985,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 kasaragodchannel.com#@#.elementor-widget-shortcode
+damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -3289,7 +3289,7 @@ abhitaknewsuk.in,dainikjaltedeep.com,entethiruvambady.com,jaunpur24.com,newstrut
 dailybihar.in##.stream-item-below-post-content img
 satyagrahnews.in##.stream-item-in-post
 bankalive.net,narsingdirbani.com,pragativahini.com##.stream-item-inline-post
-bombaysamachar.com,chhattisgarhtimes.in,devbhoomilive.com,eastcoastdaily.com,hamarcg.in,hindubulletin.in,kelanchaltimes.com,khabarinbox.com,livequicknews.in,magadhheadlines.com,mbkhabar.com,nationalpresstimes.com,natunbarta.com,nepaltvonline.com,northindiastatesman.com,sajagindia.com,thetimesofchhattisgarh.com,tismedia.in##.stream-item-mag
+bombaysamachar.com,chanakyanews24.com,chhattisgarhtimes.in,devbhoomilive.com,eastcoastdaily.com,hamarcg.in,hindubulletin.in,kelanchaltimes.com,khabarinbox.com,livequicknews.in,magadhheadlines.com,mbkhabar.com,nationalpresstimes.com,natunbarta.com,nepaltvonline.com,northindiastatesman.com,sajagindia.com,thetimesofchhattisgarh.com,tismedia.in##.stream-item-mag
 dastaktimes.org##.stream-item-mag .wp-block-image
 akkinikkunchu.com##.stream-item-mag img
 bhartianews.com,haqeeqattoday.com,tamilveedhi.com##.stream-item-top
@@ -3515,7 +3515,7 @@ hindustandailynews.com,jansaamna.com,jiwanjotsavera.com,khabarinbox.com,purvanch
 barishalpostnews.com,bharatnews18.in,bograsangbad.com,expertmedianews.com,khabarinbox.com,mithilacitynews.in,navsatta.com,nayabharat.live,pahiloprahar.com,parvatanchal.com,sakshikhabar.com,sandeshnews.in,sustothaki.com,tehelkaindianews.com,thehawabaaz.com,thehindkeshari.in,vikalptimes.com##.theiaStickySidebar .widget_custom_html
 karnatakavoice.com##.theiaStickySidebar .widget_custom_html:not(#custom_html-4)
 gramyasandesh.org##.theiaStickySidebar .widget_custom_html:not(#custom_html-8,#custom_html-9)
-aajexpress.com,acpnews24.com,aryasamay.com,awazlive.com,awaznews24x7.com,barishalpostnews.com,bastabbadi.com,biharfeed.com,bojrodhoni.com,cgtop36.com,garhninad.com,hamarahimachal.com,hindustanopinion.com,jantakiaawaznews.com,jharkhandnews.live,khabrimedia.com,khaskhabar24.com,malwanews.com,meherpurnews.com,mitanbhoomi.com,nandighoshatv.com,news85.in,newsmithila.com,newsnasha.com,newsroom9.com,parvatjan.com,rajarhatbd.com,rudrakshnews.com,sabkajammukashmir.com,sitakundtimes.com,sunmision.tv,thejoharnews.com,theloktantra.com,tosnews.com,upnewsnetwork24.in,vismayamadyama.com,vorerava24.com##.theiaStickySidebar .widget_media_image
+aajexpress.com,acpnews24.com,aryasamay.com,awazlive.com,awaznews24x7.com,barishalpostnews.com,bastabbadi.com,biharfeed.com,bojrodhoni.com,cgtop36.com,chanakyanews24.com,garhninad.com,hamarahimachal.com,hindustanopinion.com,jantakiaawaznews.com,jharkhandnews.live,khabrimedia.com,khaskhabar24.com,malwanews.com,meherpurnews.com,mitanbhoomi.com,nandighoshatv.com,news85.in,newsmithila.com,newsnasha.com,newsroom9.com,parvatjan.com,rajarhatbd.com,rudrakshnews.com,sabkajammukashmir.com,sitakundtimes.com,sunmision.tv,thejoharnews.com,theloktantra.com,tosnews.com,upnewsnetwork24.in,vismayamadyama.com,vorerava24.com##.theiaStickySidebar .widget_media_image
 khabar36.com##.theiaStickySidebar .widget_media_image:not(#block-2):not(#media_image-17)
 sabkasandesh.com##.theiaStickySidebar .widget_media_image:not(#media_image-15)
 anmolnews24.com##.theiaStickySidebar .widget_media_image:not(#media_image-77,#media_image-79,#media_image-78)
