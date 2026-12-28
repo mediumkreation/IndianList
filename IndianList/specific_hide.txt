@@ -452,7 +452,7 @@ lalluram.com###lr-sidebar-slider-ad
 chandpurreport.com###main .code-block
 jansangathan.com###main .container
 dailynewsreport.in###main .entered:not([src*="WhatsApp-Join-Link.jpg"])
-janpatranews.com,newsuperbharat.com###main .widget_custom_html
+newsuperbharat.com###main .widget_custom_html
 chhapratoday.com,songbadpratidin.com###main .widget_media_image
 newsxindia.com###main .widget_sow-image
 naturalnews.co.in###main aside.widget_media_image
@@ -1474,6 +1474,7 @@ digitalkhabar.com##.awac-wrapper
 newstaglive.com##.axil-banner
 newstaglive.com##.axile-ads-wrapper
 news14india.com,sudurpashimkhabar.com##.ays-pb-modals
+janpatranews.com##.ays_content_box
 bolbihar.in##.b-ads
 khabarbreak.com,ratosamachar.com##.b-image
 manabadi.co.in##.backg-g
@@ -1985,8 +1986,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-kasaragodchannel.com#@#.elementor-widget-shortcode
 damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
+kasaragodchannel.com#@#.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -3512,7 +3513,7 @@ kasaragod.com##.theiaStickySidebar .text-html-box
 citynews24.org,hadapsarexpress.com##.theiaStickySidebar .widget.HTML
 jhabuatimes.in,livenewsexpress.in##.theiaStickySidebar .widget.Image
 hindustandailynews.com,jansaamna.com,jiwanjotsavera.com,khabarinbox.com,purvanchalnews.com##.theiaStickySidebar .widget_block
-barishalpostnews.com,bharatnews18.in,bograsangbad.com,expertmedianews.com,khabarinbox.com,mithilacitynews.in,navsatta.com,nayabharat.live,pahiloprahar.com,parvatanchal.com,sakshikhabar.com,sandeshnews.in,sustothaki.com,tehelkaindianews.com,thehawabaaz.com,thehindkeshari.in,vikalptimes.com##.theiaStickySidebar .widget_custom_html
+barishalpostnews.com,bharatnews18.in,bograsangbad.com,expertmedianews.com,janpatranews.com,khabarinbox.com,mithilacitynews.in,navsatta.com,nayabharat.live,pahiloprahar.com,parvatanchal.com,sakshikhabar.com,sandeshnews.in,sustothaki.com,tehelkaindianews.com,thehawabaaz.com,thehindkeshari.in,vikalptimes.com##.theiaStickySidebar .widget_custom_html
 karnatakavoice.com##.theiaStickySidebar .widget_custom_html:not(#custom_html-4)
 gramyasandesh.org##.theiaStickySidebar .widget_custom_html:not(#custom_html-8,#custom_html-9)
 aajexpress.com,acpnews24.com,aryasamay.com,awazlive.com,awaznews24x7.com,barishalpostnews.com,bastabbadi.com,biharfeed.com,bojrodhoni.com,cgtop36.com,chanakyanews24.com,garhninad.com,hamarahimachal.com,hindustanopinion.com,jantakiaawaznews.com,jharkhandnews.live,khabrimedia.com,khaskhabar24.com,malwanews.com,meherpurnews.com,mitanbhoomi.com,nandighoshatv.com,news85.in,newsmithila.com,newsnasha.com,newsroom9.com,parvatjan.com,rajarhatbd.com,rudrakshnews.com,sabkajammukashmir.com,sitakundtimes.com,sunmision.tv,thejoharnews.com,theloktantra.com,tosnews.com,upnewsnetwork24.in,vismayamadyama.com,vorerava24.com##.theiaStickySidebar .widget_media_image
