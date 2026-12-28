@@ -5312,6 +5312,7 @@ backtobollywood.com##span[style="font-size: 8pt; color: #bdbbbb;"]
 suprovatsydney.com.au#?#.box_header:-abp-contains(Advertising)
 swarnimtimes.in#?#.entry figure:has(> figcaption:-abp-contains(Advertisement))
 taazabharat.com#?#div[class^="gb-element"]:-abp-properties(min-height)
+nayasaveranetwork.com##table.tr-caption-container
 samaynews24.com##table:has(> tbody > tr > td > a[href*="drkeshavjee.com"])
 voiceasian.news##table[height="100"]:has(> tbody > tr[bgcolor])
 voiceasian.news##table[width="1000"]:not([cellpadding])
