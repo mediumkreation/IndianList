@@ -2118,6 +2118,7 @@ avaninews.com##.fl-ad
 daniksamachar.com##.flashwp-featured-posts-area
 daniksamachar.com##.flashwp-side-widget.widget_text
 aapkaparyas.in##.flex-c-s
+kannadasamrat.com##.flex.w-full.justify-center
 arohitodaynews.com,badaunexpress.com,thekhabartimes.com##.flexslider
 sahilonline.net##.flexslider-eid
 samacharxpress.com##.flip-section
@@ -4110,6 +4111,7 @@ nepaltimes.net##[alt="body Ad"]
 pbpunjab.com##[alt="pbpunjab ad banner image"]
 anweshanam.com,gujaratmitra.in,kannadaprabha.com,southlive.in,telugupopular.com##[aria-label="Advertisement"]
 hmnewsindia.com##[aria-label="Advertisements"]
+kannadasamrat.com##[aria-label="Featured advertisement"]
 sawalnepal.com##[class$="-ad"]
 ejanakpurtoday.com##[class$="-ads"]
 gunjankhabar.com,seroferonews.com##[class$="_ads"]
