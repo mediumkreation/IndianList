@@ -5355,6 +5355,7 @@ utkalpratidin.com#?#div[id*="_O_"] div:-abp-has(> div > div > a> div *:-abp-cont
 utkalpratidin.com#?#div[id*="_O_"] div:-abp-has(div-gpt-ad > div > div > a> div *:-abp-contains(Ad:) )
 varchasvnews.com#?#.heading:-abp-has(> span:-abp-contains(Advt))
 vijayatimes.com##video.elementor-video
+pnn24.in##video[width="770"]
 vijaytimesnews.com#?#.mb-0:-abp-contains(Advertisement)
 visionnewsservice.in#?#.sidebar-widget > h2:-abp-contains(Advertisement)
 viznews.in#?#div:-abp-has(> .heading > span:-abp-contains(Advertisement))
