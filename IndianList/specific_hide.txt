@@ -4303,6 +4303,7 @@ bengali.oneindia.com##[style="min-height: 250px;"]
 gujaratsamachar.com##[style="min-height: 400px;"]
 malayalam.timesnownews.com##[style="min-height:181px"]
 kannadaprabha.com##[style="min-height:300px"]
+newsnationtv.com##[style="min-height:750px"]
 bd-journal.com##[style="text-align:center"] img
 aakhriaankh.com##[style="width:100%;max-width:900px;margin:20px auto;"]
 otvkhabar.in##[style="width:300px;height:250px;"]
