@@ -1072,6 +1072,7 @@ yugvartanews.com##.ad-banner img
 bizshala.com,mttvindia.com##.ad-banner-img
 dailymatribhumi.com##.ad-banner-item
 kannurnewsonline.in##.ad-bar-section
+real4news.in##.ad-box
 dainikayodhyatimes.in##.ad-close
 aaroananda.com,chatganrbani.com,dailykaratoa.com,dinamani.com,hnn24x7.com,hulchalnews24.com,ichowk.in,jandarshannews.in,navarashtra.com,navbharatlive.com,nethnews.lk,news18.com,pangighatidanikapatrika.in,saralpatrika.com,vaartha.com##.ad-container
 cityliveindia.com,samaynews24.com##.ad-div
@@ -1988,8 +1989,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 kasaragodchannel.com#@#.elementor-widget-shortcode
+damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
