@@ -1992,8 +1992,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 kasaragodchannel.com#@#.elementor-widget-shortcode
+damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -4315,6 +4315,7 @@ newsnationtv.com##[style="min-height:750px"]
 bd-journal.com##[style="text-align:center"] img
 aakhriaankh.com##[style="width:100%;max-width:900px;margin:20px auto;"]
 otvkhabar.in##[style="width:300px;height:250px;"]
+deshkiaawaz.in##[style^="text-align:center; margin:24px 0;"]
 gnttv.com,ibctamil.com##[tbl-feed-card]:has(.trc-content-sponsored)
 rtvonline.com##[title="Reachable Ads"]
 sunnews24x7.com##a .adv-vload
@@ -5098,6 +5099,7 @@ hrbreakingnews.com#?#div[id^="AS_O_LHS"] > div:-abp-has(> div > div > a > div > 
 infosrilankanews.info##html12
 infosrilankanews.info##html2
 ibmnews24.com#?#p:-abp-contains(Advertisement)
+deshkiaawaz.in##iframe#instagram-embed-0
 indianewscalling.com##iframe[class^="FrameAdvt"]
 hindustannewsexpress.com##iframe[id^="ContentPlaceHolder1_url"]
 hastakshep.com##iframe[id^="ifr_"]
