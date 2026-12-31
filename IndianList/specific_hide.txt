@@ -145,6 +145,7 @@ dhaka18.com###awaken_video_widget-4
 dailypunorutthan.com###backgroundad
 hindinetnews.in,ilamai.com,sitakundabarta.com###banner
 dakshinapath.com###bannerAdCarouselContainer
+khabartap.com###bannerCarousel
 cinesnacks.net###banner_header_728
 bangalorewaves.com###bannerclassfd
 nalandalive.com###bdaia-widget-html-4
@@ -1991,8 +1992,8 @@ thurannakathu.com##.elementor-widget-penci-custom-sliders
 theeditor24.com##.elementor-widget-penci-featured-boxes
 unmai.in##.elementor-widget-pixwell-ad-image
 lakfmnews.lk##.elementor-widget-rt-image
-kasaragodchannel.com#@#.elementor-widget-shortcode
 damrua.com,dobrynews.in,graminujala.com,hamarahathras.com,manavadhikarsandesh.com,navinawaznews.com,nirbhiknazar.com,pandhurnahalchalnews.in,punjablivenews.in,rsnews24.com,samachardoot.in##.elementor-widget-shortcode
+kasaragodchannel.com#@#.elementor-widget-shortcode
 mohanagarnews.com##.elementor-widget-shortcode .entered:not(iframe)
 barisalbani.com##.elementor-widget-shortcode .size-full
 arohitodaynews.in,asiantimes.in,banglasangbad24.com,bharatsarathi.com,crimekhabarbihar.com,dainikdarpan24.com,dainiksamvad.in,gmbnews.in,indiadhuandhar.in,jharkhandjansandeshtimes.com,kelanchaltimes.in,mpcnews.in,mpnewsupdate.com,news9india.in,newsinbihar.com,newsinrajasthan.com,onlinebhaskar.com,pnews.co.in,themukhbir.com,thepubliclivenews.in##.elementor-widget-shortcode img
@@ -2735,6 +2736,7 @@ najiknews.com##.news-content-inner-ad
 arthasansar.com##.news-desc figure img
 hotnewsindia.com##.news-description p > img[height="4101"]
 gorkhapatraonline.com##.news-inline-add
+khabartap.com##.news-poster
 payyolionline.in##.news-text-content > h1 img
 kakanikhabar.com##.news-times-add
 news13uttarakhand.com##.news1-before-content_6
